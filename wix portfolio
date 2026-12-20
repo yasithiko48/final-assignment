@@ -1,0 +1,16 @@
+# Yasiko — Portfolio
+
+**Live Wix Site:** [yasithiko48new.wixsite.com/my-site-1](https://yasithiko48new.wixsite.com/my-site-1)
+
+## About
+Portfolio hub for my design, vector illustration, and university coursework.
+
+- **Visual & Brand Work:** Adobe Illustrator vector pieces, Borneco Systems concepts, and product mockups
+- **Related Builds:** Figma Sites Sri Lanka economy & politics midterm project; C++ / Crow local server work in Visual Studio
+
+## Repository Note
+This repository serves as a GitHub entry and redirect link for the hosted Wix site—not a static export of the Wix editor runtime. For standalone coded files, see the local `public/` setup used with `main.cpp`.
+
+## Links
+- **Wix:** https://yasithiko48new.wixsite.com/my-site-1
+- **GitHub:** https://github.com/yasithiko48new
